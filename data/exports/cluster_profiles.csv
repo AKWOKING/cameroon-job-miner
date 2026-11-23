@@ -1,5 +1,8 @@
 ﻿cluster_id,archetype,size,top_skills,pct_of_total
-1,Systems Administrator,71,"Networking, SAP/ERP, Monitoring, CRM, Support Technique, Photoshop, TCP/IP, Java, Linux",58.2
-0,DevOps / Cloud Engineer,22,"Cloud Computing, Agile, SQL, Python, API, Docker, Azure, Java, Linux, AWS",18.0
-3,Frontend Developer,21,"Java, CSS, JavaScript, HTML, Git, MySQL, jQuery, SQL, Agile, Oracle",17.2
-2,DevOps / Cloud Engineer,8,"Java, Git, Agile, CI/CD, JavaScript, Docker, API, SQL, Oracle, Azure",6.6
+3,IT Support / Sysadmin,65,"Monitoring, CRM, Support Technique, Photoshop, Agile, Git, UI/UX, Python, API, Java",38.9
+0,Enterprise/ERP Consultant,28,"SAP/ERP, Networking, SQL, Agile, Java, Jira, CRM, Photoshop, Python, Go",16.8
+5,IT Support / Sysadmin,26,"Networking, Linux, TCP/IP, Support Technique, VPN, Cloud Computing, Monitoring",15.6
+4,Full-Stack Developer,18,"Agile, Java, JavaScript, API, CSS, SQL, MySQL, Git, PostgreSQL, HTML",10.8
+2,DevOps / Cloud Engineer,12,"Cloud Computing, Docker, Python, Azure, Agile, Bash, AWS, API, Linux, SQL",7.2
+1,Frontend Developer,11,"JavaScript, Java, CSS, Git, HTML, jQuery, UI/UX, React, Bootstrap, Angular",6.6
+6,Full-Stack Developer,7,"Java, JavaScript, MySQL, Oracle, Git, CI/CD, CSS, HTML, SQL, API",4.2

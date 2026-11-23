@@ -1,354 +1,227 @@
 ﻿if_skills,then_skills,support,confidence,lift
-Oracle,JavaScript + SQL,0.057,0.5,5.545
-JavaScript + SQL,Oracle,0.057,0.636,5.545
-MySQL,CSS + SQL,0.057,0.438,5.338
-Agile + Java,PostgreSQL,0.057,0.438,5.338
-CSS + SQL,MySQL,0.057,0.7,5.338
-PostgreSQL,Agile + Java,0.057,0.7,5.338
-Java + SQL,Oracle,0.074,0.6,5.229
-Oracle,Java + SQL,0.074,0.643,5.229
-JavaScript + React,Git,0.057,1.0,5.083
-Docker,Agile + Git,0.066,0.5,5.083
-Docker + JavaScript,Git,0.057,1.0,5.083
-Agile + Git,Docker,0.066,0.667,5.083
-Java + React,Git,0.057,1.0,5.083
-React,Git + JavaScript,0.057,0.778,4.994
-jQuery,Git + JavaScript,0.057,0.778,4.994
-jQuery,CSS + Java,0.066,0.889,4.929
-jQuery,CSS + JavaScript,0.066,0.889,4.929
-Agile + CSS,HTML,0.066,0.889,4.929
-JavaScript + SQL,MySQL,0.057,0.636,4.852
-Azure,Docker,0.057,0.636,4.852
-Docker,Azure,0.057,0.438,4.852
-MySQL,JavaScript + SQL,0.057,0.438,4.852
-HTML + SQL,CSS,0.066,1.0,4.692
-Java + SQL,MySQL,0.074,0.6,4.575
-Docker + Java,Git,0.074,0.9,4.575
-MySQL,Java + SQL,0.074,0.562,4.575
-jQuery,Git + Java,0.057,0.778,4.519
-React,Git + Java,0.057,0.778,4.519
-CSS,HTML,0.172,0.808,4.479
-HTML,CSS,0.172,0.955,4.479
-Java + Oracle,MySQL,0.057,0.583,4.448
-MySQL,Java + Oracle,0.057,0.438,4.448
-CSS + SQL,HTML,0.066,0.8,4.436
-HTML + Java,CSS,0.139,0.944,4.432
-CSS,HTML + JavaScript,0.139,0.654,4.432
-CSS,HTML + Java,0.139,0.654,4.432
-HTML + JavaScript,CSS,0.139,0.944,4.432
-Java + Oracle,SQL,0.074,0.75,4.357
-MySQL,CSS + Git,0.066,0.5,4.357
-CSS + Git,MySQL,0.066,0.571,4.357
-SQL,Java + Oracle,0.074,0.429,4.357
-CSS + JavaScript,HTML,0.139,0.773,4.285
-CSS + Java,HTML,0.139,0.773,4.285
-HTML,CSS + JavaScript,0.139,0.773,4.285
-HTML,CSS + Java,0.139,0.773,4.285
-Git + HTML,CSS,0.074,0.9,4.223
-jQuery,CSS,0.066,0.889,4.171
-HTML + MySQL,CSS,0.066,0.889,4.171
-Agile + HTML,CSS,0.066,0.889,4.171
-JavaScript + jQuery,CSS,0.066,0.889,4.171
-Java + jQuery,CSS,0.066,0.889,4.171
-SQL,Oracle,0.082,0.476,4.15
-Oracle,SQL,0.082,0.714,4.15
-API + Java,MySQL,0.057,0.538,4.106
-MySQL,API + Java,0.057,0.438,4.106
-CSS + Git,JavaScript,0.115,1.0,4.067
-Java + React,JavaScript,0.057,1.0,4.067
-Agile + Docker,Git,0.066,0.8,4.067
-jQuery,Java + JavaScript,0.074,1.0,4.067
-Oracle,Java + MySQL,0.057,0.5,4.067
-Java + jQuery,JavaScript,0.074,1.0,4.067
-JavaScript,CSS + Git,0.115,0.467,4.067
-Git + jQuery,JavaScript,0.057,1.0,4.067
-jQuery,JavaScript,0.074,1.0,4.067
-CSS + Oracle,JavaScript,0.057,1.0,4.067
-CSS + jQuery,JavaScript,0.066,1.0,4.067
-Git + HTML,JavaScript,0.082,1.0,4.067
-CSS + Java,JavaScript,0.18,1.0,4.067
-HTML + Oracle,JavaScript,0.057,1.0,4.067
-PostgreSQL,Git,0.066,0.8,4.067
-Java + Python,JavaScript,0.057,1.0,4.067
-HTML + Java,JavaScript,0.148,1.0,4.067
-JavaScript + Oracle,SQL,0.057,0.7,4.067
-Java + MySQL,Oracle,0.057,0.467,4.067
-JavaScript,CSS + Java,0.18,0.733,4.067
-Git + React,JavaScript,0.057,1.0,4.067
-PostgreSQL,Git + Java,0.057,0.7,4.067
-JavaScript,HTML + Java,0.148,0.6,4.067
-MySQL,Git + JavaScript,0.082,0.625,4.013
-Git + JavaScript,MySQL,0.082,0.526,4.013
-MySQL,Git + Java,0.09,0.688,3.994
-Git + Java,MySQL,0.09,0.524,3.994
-JavaScript + MySQL,CSS,0.09,0.846,3.97
-CSS,JavaScript + MySQL,0.09,0.423,3.97
-JavaScript + jQuery,Git,0.057,0.778,3.954
-CI/CD + Java,Git,0.057,0.778,3.954
-Java + PostgreSQL,Git,0.057,0.778,3.954
-Java + jQuery,Git,0.057,0.778,3.954
-jQuery,Git,0.057,0.778,3.954
-React,Git,0.057,0.778,3.954
-Git,JavaScript + MySQL,0.082,0.417,3.91
-JavaScript + MySQL,Git,0.082,0.769,3.91
-JavaScript + Oracle,HTML,0.057,0.7,3.882
-Agile + Java,MySQL,0.066,0.5,3.812
-MySQL,Oracle,0.057,0.438,3.812
-CSS + Java,MySQL,0.09,0.5,3.812
-MySQL,CSS + JavaScript,0.09,0.688,3.812
-Agile + Java,Oracle,0.057,0.438,3.812
-MySQL,CSS + Java,0.09,0.688,3.812
-Oracle,MySQL,0.057,0.5,3.812
-Oracle,Agile + Java,0.057,0.5,3.812
-CSS + JavaScript,MySQL,0.09,0.5,3.812
-MySQL,Agile + Java,0.066,0.5,3.812
-PostgreSQL,Agile,0.066,0.8,3.754
-Docker + Git,Agile,0.066,0.8,3.754
-Java + MySQL,Git,0.09,0.733,3.728
-Git,Java + MySQL,0.09,0.458,3.728
-CSS + MySQL,JavaScript,0.09,0.917,3.728
-Git + MySQL,JavaScript,0.082,0.909,3.697
-Agile + JavaScript,HTML,0.066,0.667,3.697
-CI/CD,Git + Java,0.057,0.636,3.697
-CSS + MySQL,HTML,0.066,0.667,3.697
-Git + Java,JavaScript,0.156,0.905,3.679
-JavaScript,Git + Java,0.156,0.633,3.679
-Java + PostgreSQL,Agile,0.057,0.778,3.65
-SQL,MySQL,0.082,0.476,3.631
-MySQL,SQL,0.082,0.625,3.631
-Java + PostgreSQL,JavaScript,0.066,0.889,3.615
-Agile + CSS,JavaScript,0.066,0.889,3.615
-HTML + MySQL,JavaScript,0.066,0.889,3.615
-Agile + HTML,JavaScript,0.066,0.889,3.615
-CSS + Git,HTML,0.074,0.643,3.565
-HTML,CSS + Git,0.074,0.409,3.565
-API + JavaScript,Git,0.057,0.7,3.558
-MongoDB,JavaScript,0.057,0.875,3.558
-Java + MongoDB,JavaScript,0.057,0.875,3.558
-MongoDB,Java + JavaScript,0.057,0.875,3.558
-Git + SQL,JavaScript,0.057,0.875,3.558
-Java + MySQL,JavaScript,0.107,0.867,3.524
-JavaScript,Java + MySQL,0.107,0.433,3.524
-MySQL,CSS,0.098,0.75,3.519
-CSS,MySQL,0.098,0.462,3.519
-API + Java,Git,0.074,0.692,3.519
-MySQL,Git,0.09,0.688,3.495
-Git,MySQL,0.09,0.458,3.495
-Java + MySQL,SQL,0.074,0.6,3.486
-SQL,Java + MySQL,0.074,0.429,3.486
-Git + JavaScript,CSS,0.115,0.737,3.457
-CSS,Git + JavaScript,0.115,0.538,3.457
-CSS,JavaScript,0.18,0.846,3.441
-CSS,Java + MySQL,0.09,0.423,3.441
-JavaScript,CSS,0.18,0.733,3.441
-Java + JavaScript,CSS,0.18,0.733,3.441
-CSS,Java + JavaScript,0.18,0.846,3.441
-Java + MySQL,CSS,0.09,0.733,3.441
-JavaScript + MySQL,HTML,0.066,0.615,3.413
-JavaScript + SQL,CSS,0.066,0.727,3.413
-Git + MySQL,CSS,0.066,0.727,3.413
-CSS + MySQL,Git,0.066,0.667,3.389
-MySQL,HTML + Java,0.066,0.5,3.389
-HTML + JavaScript,MySQL,0.066,0.444,3.389
-HTML + Java,MySQL,0.066,0.444,3.389
-CSS + MySQL,SQL,0.057,0.583,3.389
-Java + Oracle,JavaScript,0.082,0.833,3.389
-Oracle,HTML + Java,0.057,0.5,3.389
-MySQL,HTML + JavaScript,0.066,0.5,3.389
-Oracle,HTML + JavaScript,0.057,0.5,3.389
-Docker,Agile + Java,0.057,0.438,3.336
-Agile + Java,Docker,0.057,0.438,3.336
-JavaScript,HTML,0.148,0.6,3.327
-Java + JavaScript,HTML,0.148,0.6,3.327
-HTML,JavaScript,0.148,0.818,3.327
-HTML,Java + JavaScript,0.148,0.818,3.327
-MySQL,JavaScript,0.107,0.812,3.304
-JavaScript,MySQL,0.107,0.433,3.304
-MySQL,Java + JavaScript,0.107,0.812,3.304
-Java + JavaScript,MySQL,0.107,0.433,3.304
-CSS + HTML,JavaScript,0.139,0.81,3.292
-JavaScript,CSS + HTML,0.139,0.567,3.292
-MySQL + SQL,CSS,0.057,0.7,3.285
-JavaScript + Oracle,CSS,0.057,0.7,3.285
-Docker + Java,Agile,0.057,0.7,3.285
-Git + Java,Docker,0.074,0.429,3.268
-Docker,Git + Java,0.074,0.562,3.268
-PostgreSQL,Java + JavaScript,0.066,0.8,3.253
-CSS + SQL,JavaScript,0.066,0.8,3.253
-PostgreSQL,JavaScript,0.066,0.8,3.253
-CSS + JavaScript,Git,0.115,0.636,3.235
-Git,CSS + JavaScript,0.115,0.583,3.235
-Git,CSS + Java,0.115,0.583,3.235
-CSS + Java,Git,0.115,0.636,3.235
-Java + Oracle,HTML,0.057,0.583,3.235
-JavaScript + SQL,Git,0.057,0.636,3.235
-CI/CD,Git,0.057,0.636,3.235
-Java + JavaScript,Git,0.156,0.633,3.219
-JavaScript,Git,0.156,0.633,3.219
-Git,JavaScript,0.156,0.792,3.219
-Git,Java + JavaScript,0.156,0.792,3.219
-JavaScript + Python,Java,0.057,1.0,3.211
-JavaScript + Oracle,Java,0.082,1.0,3.211
-HTML + Oracle,Java,0.057,1.0,3.211
-JavaScript + MongoDB,Java,0.057,1.0,3.211
-JavaScript + MySQL,Java,0.107,1.0,3.211
-Agile + Oracle,Java,0.057,1.0,3.211
-CI/CD + Git,Java,0.057,1.0,3.211
-CI/CD + JavaScript,Java,0.057,1.0,3.211
-API + JavaScript,Java,0.082,1.0,3.211
-CSS + Git,Java,0.115,1.0,3.211
-MySQL + Oracle,Java,0.057,1.0,3.211
-JavaScript,Java,0.246,1.0,3.211
-CSS + jQuery,Java,0.066,1.0,3.211
-MongoDB,Java,0.066,1.0,3.211
-Java,Git + JavaScript,0.156,0.5,3.211
-Git + JavaScript,Java,0.156,1.0,3.211
-jQuery,Java,0.074,1.0,3.211
-Spring,Java,0.057,1.0,3.211
-CSS + JavaScript,Java,0.18,1.0,3.211
-Git + HTML,Java,0.082,1.0,3.211
-Docker + JavaScript,Java,0.057,1.0,3.211
-CSS + Oracle,Java,0.057,1.0,3.211
-Java,CSS + JavaScript,0.18,0.579,3.211
-Java,JavaScript,0.246,0.789,3.211
-Git + React,Java,0.057,1.0,3.211
-API + Git,Java,0.074,1.0,3.211
-Git + SQL,Java,0.066,1.0,3.211
-Git + MySQL,Java,0.09,1.0,3.211
-Git + jQuery,Java,0.057,1.0,3.211
-HTML + JavaScript,Java,0.148,1.0,3.211
-Java,HTML + JavaScript,0.148,0.474,3.211
-JavaScript + PostgreSQL,Java,0.066,1.0,3.211
-Agile + JavaScript,Java,0.098,1.0,3.211
-JavaScript + SQL,Java,0.09,1.0,3.211
-JavaScript + jQuery,Java,0.074,1.0,3.211
-JavaScript + React,Java,0.057,1.0,3.211
-Agile + MySQL,Java,0.066,1.0,3.211
-Docker,Git,0.082,0.625,3.177
-Git,Docker,0.082,0.417,3.177
-CI/CD + Java,JavaScript,0.057,0.778,3.163
-React,Java + JavaScript,0.057,0.778,3.163
-React,JavaScript,0.057,0.778,3.163
-API + Git,JavaScript,0.057,0.778,3.163
-API + Java,JavaScript,0.082,0.769,3.128
-Git + Java,CSS,0.115,0.667,3.128
-JavaScript + MySQL,SQL,0.057,0.538,3.128
-Agile + JavaScript,CSS,0.066,0.667,3.128
-CSS,Git + Java,0.115,0.538,3.128
-MySQL,HTML,0.074,0.562,3.119
-HTML,MySQL,0.074,0.409,3.119
-API,Agile + Java,0.066,0.4,3.05
-MySQL,API,0.066,0.5,3.05
-Agile + Java,API,0.066,0.5,3.05
-API,MySQL,0.066,0.4,3.05
-Agile + Java,JavaScript,0.098,0.75,3.05
-JavaScript,Agile + Java,0.098,0.4,3.05
-MySQL,Java,0.123,0.937,3.01
-CI/CD,Agile,0.057,0.636,2.986
-Azure,Agile,0.057,0.636,2.986
-Java + SQL,JavaScript,0.09,0.733,2.982
-Agile + JavaScript,Git,0.057,0.583,2.965
-Java + MySQL,HTML,0.066,0.533,2.958
-CSS + MySQL,Java,0.09,0.917,2.943
-Docker,Agile,0.082,0.625,2.933
-Git + JavaScript,HTML,0.082,0.526,2.919
-HTML,Git + JavaScript,0.082,0.455,2.919
-Oracle,JavaScript,0.082,0.714,2.905
-Agile + Java,SQL,0.066,0.5,2.905
-Oracle,Java + JavaScript,0.082,0.714,2.905
-API,SQL,0.082,0.5,2.905
-SQL,API,0.082,0.476,2.905
-MySQL,CSS + HTML,0.066,0.5,2.905
-PostgreSQL,Java,0.074,0.9,2.889
-MySQL + SQL,Java,0.074,0.9,2.889
-Oracle + SQL,Java,0.074,0.9,2.889
-Docker + Git,Java,0.074,0.9,2.889
-API + Java,Agile,0.066,0.615,2.888
-Agile + Java,Git,0.074,0.562,2.859
-Agile + HTML,Java,0.066,0.889,2.854
-Agile + CSS,Java,0.066,0.889,2.854
-HTML + MySQL,Java,0.066,0.889,2.854
-Java + MySQL,API,0.057,0.467,2.847
-Docker + Git,JavaScript,0.057,0.7,2.847
-MySQL + SQL,JavaScript,0.057,0.7,2.847
-Oracle + SQL,JavaScript,0.057,0.7,2.847
-Docker + Java,JavaScript,0.057,0.7,2.847
-Git,HTML + JavaScript,0.082,0.417,2.824
-HTML + JavaScript,Git,0.082,0.556,2.824
-HTML + Java,Git,0.082,0.556,2.824
-Git,HTML + Java,0.082,0.417,2.824
-Agile + PostgreSQL,Java,0.057,0.875,2.809
-Java,Git,0.172,0.553,2.809
-Docker,Git + JavaScript,0.057,0.438,2.809
-Git,Java,0.172,0.875,2.809
-Git + PostgreSQL,Java,0.057,0.875,2.809
-API + MySQL,Java,0.057,0.875,2.809
-Oracle,CSS + JavaScript,0.057,0.5,2.773
-Agile + Java,HTML,0.066,0.5,2.773
-Oracle,CSS + Java,0.057,0.5,2.773
-Oracle,HTML,0.057,0.5,2.773
-Oracle,Java,0.098,0.857,2.752
-CSS,Git,0.115,0.538,2.737
-Java + Oracle,CSS,0.057,0.583,2.737
-Git,CSS,0.115,0.583,2.737
-Java + Oracle,Agile,0.057,0.583,2.737
-CSS,Java,0.18,0.846,2.717
-Java,CSS,0.18,0.579,2.717
-Java + SQL,Git,0.066,0.533,2.711
-HTML,Git + Java,0.082,0.455,2.641
-Git + Java,HTML,0.082,0.476,2.641
-CI/CD,Java,0.074,0.818,2.627
-HTML,Java,0.148,0.818,2.627
-Java,HTML,0.148,0.474,2.627
-Git + Java,API,0.074,0.429,2.614
-API,Git + Java,0.074,0.45,2.614
-CSS + HTML,Java,0.139,0.81,2.599
-Java,CSS + HTML,0.139,0.447,2.599
-CI/CD,Java + JavaScript,0.057,0.636,2.588
-CI/CD,JavaScript,0.057,0.636,2.588
-API + Agile,Java,0.066,0.8,2.568
-CSS + SQL,Java,0.066,0.8,2.568
-Java + SQL,CSS,0.066,0.533,2.503
-Java + MySQL,Agile,0.066,0.533,2.503
-Java + SQL,Agile,0.066,0.533,2.503
-React,Java,0.057,0.778,2.497
-SQL,Agile,0.09,0.524,2.458
-Agile,SQL,0.09,0.423,2.458
-Agile + Git,Java,0.074,0.75,2.408
-Agile + Git,JavaScript,0.057,0.583,2.372
-MySQL,Agile,0.066,0.5,2.346
-Oracle,Agile,0.057,0.5,2.346
-Git,Agile,0.098,0.5,2.346
-Agile,Git,0.098,0.462,2.346
-Agile + Java,CSS,0.066,0.5,2.346
-Oracle,CSS,0.057,0.5,2.346
-API,Agile,0.082,0.5,2.346
-Agile + SQL,Java,0.066,0.727,2.335
-Git,HTML,0.082,0.417,2.311
-HTML,Git,0.082,0.455,2.311
-SQL,Java,0.123,0.714,2.293
-API,Git,0.074,0.45,2.288
-Agile + Docker,Java,0.057,0.7,2.247
-SQL,CSS,0.082,0.476,2.234
-CSS + HTML,Git,0.074,0.429,2.179
-SQL,Java + JavaScript,0.09,0.524,2.13
-SQL,JavaScript,0.09,0.524,2.13
-API,Java,0.107,0.65,2.087
-HTML + Java,Agile,0.066,0.444,2.085
-HTML + JavaScript,Agile,0.066,0.444,2.085
-API,JavaScript,0.082,0.5,2.033
-Python,JavaScript,0.057,0.5,2.033
-Python,Java + JavaScript,0.057,0.5,2.033
-API,Java + JavaScript,0.082,0.5,2.033
-Git + Java,Agile,0.074,0.429,2.011
-Docker,Java,0.082,0.625,2.007
-Java,Agile,0.131,0.421,1.976
-Agile,Java,0.131,0.615,1.976
-HTML,Agile,0.074,0.409,1.92
-JavaScript,Agile,0.098,0.4,1.877
-Agile,JavaScript,0.098,0.462,1.877
-Java + JavaScript,Agile,0.098,0.4,1.877
-Agile,Java + JavaScript,0.098,0.462,1.877
-Docker,Java + JavaScript,0.057,0.438,1.779
-Docker,JavaScript,0.057,0.438,1.779
-Python,Java,0.057,0.5,1.605
+Java + SQL,Oracle,0.054,0.529,6.315
+Oracle,Java + SQL,0.054,0.643,6.315
+Docker,Azure,0.054,0.45,5.781
+Azure,Docker,0.054,0.692,5.781
+MySQL,CSS + Git,0.054,0.5,5.567
+CSS + Git,MySQL,0.054,0.6,5.567
+HTML,CSS,0.132,0.957,5.508
+CSS,HTML,0.132,0.759,5.508
+MySQL,Java + SQL,0.06,0.556,5.458
+Java + SQL,MySQL,0.06,0.588,5.458
+CSS,HTML + Java,0.108,0.621,5.456
+HTML + Java,CSS,0.108,0.947,5.456
+CSS,HTML + JavaScript,0.108,0.621,5.456
+HTML + JavaScript,CSS,0.108,0.947,5.456
+Docker,Agile + Git,0.054,0.45,5.368
+Agile + Git,Docker,0.054,0.643,5.368
+Docker + Java,Git,0.06,0.909,5.235
+CSS + Java,HTML,0.108,0.72,5.228
+HTML,CSS + Java,0.108,0.783,5.228
+CSS + JavaScript,HTML,0.108,0.72,5.228
+HTML,CSS + JavaScript,0.108,0.783,5.228
+API + Java,MySQL,0.054,0.562,5.219
+MySQL,API + Java,0.054,0.5,5.219
+Git + HTML,CSS,0.054,0.9,5.183
+Git + JavaScript,MySQL,0.066,0.55,5.103
+MySQL,Git + JavaScript,0.066,0.611,5.103
+Java + React,JavaScript,0.054,1.0,5.061
+jQuery,Java + JavaScript,0.054,1.0,5.061
+Node.js,Java + JavaScript,0.054,1.0,5.061
+Java + Node.js,JavaScript,0.054,1.0,5.061
+Git + HTML,JavaScript,0.06,1.0,5.061
+HTML + Java,JavaScript,0.114,1.0,5.061
+jQuery,JavaScript,0.054,1.0,5.061
+Node.js,JavaScript,0.054,1.0,5.061
+JavaScript,HTML + Java,0.114,0.576,5.061
+Java + jQuery,JavaScript,0.054,1.0,5.061
+JavaScript,CSS + Java,0.15,0.758,5.061
+CSS + Git,JavaScript,0.09,1.0,5.061
+JavaScript,CSS + Git,0.09,0.455,5.061
+CSS + Java,JavaScript,0.15,1.0,5.061
+CSS,JavaScript + MySQL,0.078,0.448,4.991
+JavaScript + MySQL,CSS,0.078,0.867,4.991
+MySQL,Git + Java,0.072,0.667,4.841
+Git + Java,MySQL,0.072,0.522,4.841
+MySQL,CSS + JavaScript,0.078,0.722,4.824
+CSS + Java,MySQL,0.078,0.52,4.824
+CSS + JavaScript,MySQL,0.078,0.52,4.824
+MySQL,CSS + Java,0.078,0.722,4.824
+CSS + MySQL,JavaScript,0.078,0.929,4.699
+MySQL,Agile + Java,0.054,0.5,4.639
+Java + Oracle,SQL,0.054,0.75,4.639
+Git + MySQL,JavaScript,0.066,0.917,4.639
+Agile + Java,MySQL,0.054,0.5,4.639
+Java + PostgreSQL,JavaScript,0.06,0.909,4.601
+Agile + CSS,JavaScript,0.054,0.9,4.555
+MySQL,CSS,0.084,0.778,4.479
+CSS,MySQL,0.084,0.483,4.479
+Java + MySQL,JavaScript,0.09,0.882,4.465
+JavaScript,Java + MySQL,0.09,0.455,4.465
+Oracle,SQL,0.06,0.714,4.418
+Java + MySQL,CSS,0.078,0.765,4.404
+CSS,Java + MySQL,0.078,0.448,4.404
+Git + Java,JavaScript,0.12,0.87,4.401
+JavaScript,Git + Java,0.12,0.606,4.401
+Java + JavaScript,CSS,0.15,0.758,4.363
+CSS,Java + JavaScript,0.15,0.862,4.363
+CSS,JavaScript,0.15,0.862,4.363
+JavaScript,CSS,0.15,0.758,4.363
+CSS + Git,HTML,0.054,0.6,4.357
+JavaScript + SQL,CSS,0.054,0.75,4.319
+CSS,Git + JavaScript,0.09,0.517,4.319
+Git + JavaScript,CSS,0.09,0.75,4.319
+Agile + Docker,Git,0.054,0.75,4.319
+Git + MySQL,CSS,0.054,0.75,4.319
+JavaScript + MySQL,Git,0.066,0.733,4.223
+MySQL,Java + JavaScript,0.09,0.833,4.217
+MySQL,JavaScript,0.09,0.833,4.217
+Java + Oracle,JavaScript,0.06,0.833,4.217
+Java + JavaScript,MySQL,0.09,0.455,4.217
+JavaScript,MySQL,0.09,0.455,4.217
+HTML,Java + JavaScript,0.114,0.826,4.181
+Java + JavaScript,HTML,0.114,0.576,4.181
+HTML,JavaScript,0.114,0.826,4.181
+JavaScript,HTML,0.114,0.576,4.181
+JavaScript,CSS + HTML,0.108,0.545,4.14
+React,JavaScript,0.054,0.818,4.14
+React,Java + JavaScript,0.054,0.818,4.14
+CSS + SQL,JavaScript,0.054,0.818,4.14
+CSS + HTML,JavaScript,0.108,0.818,4.14
+Git,Java + MySQL,0.072,0.414,4.065
+Java + MySQL,Git,0.072,0.706,4.065
+Docker + Git,Agile,0.054,0.75,4.04
+Agile + JavaScript,CSS,0.054,0.692,3.987
+PostgreSQL,Git,0.054,0.692,3.987
+jQuery,Java,0.054,1.0,3.976
+JavaScript,Java,0.198,1.0,3.976
+MongoDB,Java,0.054,1.0,3.976
+Node.js,Java,0.054,1.0,3.976
+Agile + MySQL,Java,0.054,1.0,3.976
+Agile + JavaScript,Java,0.078,1.0,3.976
+CSS + Git,Java,0.09,1.0,3.976
+Java,JavaScript,0.198,0.786,3.976
+API + JavaScript,Java,0.072,1.0,3.976
+Git + HTML,Java,0.06,1.0,3.976
+JavaScript + PostgreSQL,Java,0.06,1.0,3.976
+JavaScript + jQuery,Java,0.054,1.0,3.976
+JavaScript + SQL,Java,0.072,1.0,3.976
+Java,Git + JavaScript,0.12,0.476,3.976
+Git + MySQL,Java,0.072,1.0,3.976
+JavaScript + React,Java,0.054,1.0,3.976
+JavaScript + Oracle,Java,0.06,1.0,3.976
+JavaScript + MySQL,Java,0.09,1.0,3.976
+Java,HTML + JavaScript,0.114,0.452,3.976
+JavaScript + Node.js,Java,0.054,1.0,3.976
+Git + JavaScript,Java,0.12,1.0,3.976
+CSS + JavaScript,Java,0.15,1.0,3.976
+Java,CSS + JavaScript,0.15,0.595,3.976
+HTML + JavaScript,Java,0.114,1.0,3.976
+API + Java,Git,0.066,0.688,3.959
+PostgreSQL,JavaScript,0.06,0.769,3.893
+PostgreSQL,Java + JavaScript,0.06,0.769,3.893
+MySQL,Git,0.072,0.667,3.839
+Git,MySQL,0.072,0.414,3.839
+API + Java,JavaScript,0.072,0.75,3.795
+SQL,MySQL,0.066,0.407,3.78
+MySQL,SQL,0.066,0.611,3.78
+Git + Java,CSS,0.09,0.652,3.756
+CSS,Git + Java,0.09,0.517,3.756
+Java,MySQL,0.102,0.405,3.755
+MySQL,Java,0.102,0.944,3.755
+PostgreSQL,Agile,0.054,0.692,3.73
+API,Agile + Java,0.06,0.4,3.711
+Agile + Java,API,0.06,0.556,3.711
+MySQL,API,0.06,0.556,3.711
+API,MySQL,0.06,0.4,3.711
+CSS + MySQL,Git,0.054,0.643,3.702
+CSS + MySQL,Java,0.078,0.929,3.692
+Agile + Java,JavaScript,0.078,0.722,3.655
+API + Git,Java,0.066,0.917,3.645
+Java + MySQL,SQL,0.06,0.588,3.638
+Git + Java,Docker,0.06,0.435,3.63
+MySQL,HTML,0.054,0.5,3.63
+Docker,Git + Java,0.06,0.5,3.63
+HTML,Git + JavaScript,0.06,0.435,3.63
+Git + JavaScript,HTML,0.06,0.5,3.63
+Git + SQL,Java,0.06,0.909,3.615
+MySQL + SQL,Java,0.06,0.909,3.615
+Oracle,Java + JavaScript,0.06,0.714,3.615
+Oracle,JavaScript,0.06,0.714,3.615
+API + MySQL,Java,0.054,0.9,3.579
+Agile + CSS,Java,0.054,0.9,3.579
+Oracle + SQL,Java,0.054,0.9,3.579
+Java + SQL,JavaScript,0.072,0.706,3.572
+Java + MySQL,API,0.054,0.529,3.536
+Agile + Java,Git,0.066,0.611,3.519
+JavaScript,Git,0.12,0.606,3.49
+Java + JavaScript,Git,0.12,0.606,3.49
+Git,Java + JavaScript,0.12,0.69,3.49
+Git,JavaScript,0.12,0.69,3.49
+CSS + JavaScript,Git,0.09,0.6,3.455
+Git,Docker,0.072,0.414,3.455
+Docker,Git,0.072,0.6,3.455
+Git,CSS + Java,0.09,0.517,3.455
+CSS + Java,Git,0.09,0.6,3.455
+Git,CSS + JavaScript,0.09,0.517,3.455
+Agile + Java,SQL,0.06,0.556,3.436
+Java,CSS,0.15,0.595,3.428
+CSS,Java,0.15,0.862,3.428
+Oracle,Java,0.072,0.857,3.408
+Java + SQL,Git,0.06,0.588,3.387
+API + Java,Agile,0.06,0.625,3.367
+PostgreSQL,Java,0.066,0.846,3.364
+API + Agile,Java,0.06,0.833,3.313
+Docker + Git,Java,0.06,0.833,3.313
+HTML,Java,0.114,0.826,3.285
+Java,HTML,0.114,0.452,3.285
+Java,CSS + HTML,0.108,0.429,3.253
+React,Java,0.054,0.818,3.253
+CSS + SQL,Java,0.054,0.818,3.253
+CSS + HTML,Java,0.108,0.818,3.253
+Docker,Agile,0.072,0.6,3.232
+API,SQL,0.078,0.52,3.216
+SQL,API,0.078,0.481,3.216
+API,Git + Java,0.066,0.44,3.195
+Git + Java,API,0.066,0.478,3.195
+Java + SQL,Agile,0.06,0.588,3.169
+Git + Java,HTML,0.06,0.435,3.157
+HTML,Git + Java,0.06,0.435,3.157
+Git,Java,0.138,0.793,3.154
+Java,Git,0.138,0.548,3.154
+Agile + Git,Java,0.066,0.786,3.124
+Agile + SQL,Java,0.06,0.769,3.059
+Java + SQL,CSS,0.054,0.529,3.049
+HTML + JavaScript,Git,0.06,0.526,3.031
+HTML + Java,Git,0.06,0.526,3.031
+CI/CD,Java,0.054,0.75,2.982
+Git,CSS,0.09,0.517,2.979
+CSS,Git,0.09,0.517,2.979
+Agile + Java,CSS,0.054,0.5,2.879
+Java + MySQL,Agile,0.054,0.529,2.852
+Git,API,0.072,0.414,2.764
+API,Git,0.072,0.48,2.764
+MySQL,Agile,0.054,0.5,2.694
+Git + Java,SQL,0.06,0.435,2.689
+Agile,Git,0.084,0.452,2.601
+Git,Agile,0.084,0.483,2.601
+Agile,SQL,0.078,0.419,2.594
+SQL,Agile,0.078,0.481,2.594
+API,Agile,0.072,0.48,2.586
+Git + Java,Agile,0.066,0.478,2.576
+API,Java,0.096,0.64,2.545
+Java,SQL,0.102,0.405,2.504
+HTML,Git,0.06,0.435,2.504
+SQL,Java,0.102,0.63,2.504
+API,JavaScript,0.072,0.48,2.429
+API,Java + JavaScript,0.072,0.48,2.429
+CSS + HTML,Git,0.054,0.409,2.356
+SQL,Git,0.066,0.407,2.346
+SQL,CSS,0.066,0.407,2.346
+Agile,Java,0.108,0.581,2.309
+Java,Agile,0.108,0.429,2.309
+SQL,JavaScript,0.072,0.444,2.249
+SQL,Java + JavaScript,0.072,0.444,2.249
+Docker,Java,0.066,0.55,2.187
+Agile,JavaScript,0.078,0.419,2.122
+Agile,Java + JavaScript,0.078,0.419,2.122
